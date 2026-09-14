@@ -255,7 +255,7 @@ export default function GeradorAtendimento() {
 
   return (
     <div className="container">
-      <h2>Gerador de Registro de Atendimento</h2>
+      <h2>Catl</h2>
 
       {/* Abas com Ref e Scroll */}
       <div className="tabs" ref={tabsRef} style={{ overflowX: 'auto', display: 'flex', whiteSpace: 'nowrap' }}>
