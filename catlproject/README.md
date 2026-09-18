@@ -4,6 +4,7 @@ Melhorias
 
 2. E se todas as abas forem preenchidas a partir de uma só aba?
 
+3. Criar a lógica em cadastro (aba3) -> Se a localização do saequi for de origem (puxar equipamento instalado para atualizar) caso ao contrário puxar o equipamento que foi desinstalado.
 
 Erros
 
