@@ -6,6 +6,8 @@ Melhorias
 
 3. Criar a lógica em cadastro (aba3) -> Se a localização do saequi for de origem (puxar equipamento instalado para atualizar) caso ao contrário puxar o equipamento que foi desinstalado.
 
+4. Adicionar fonte de energia na aba de periféricos.
+
 Erros
 
 
